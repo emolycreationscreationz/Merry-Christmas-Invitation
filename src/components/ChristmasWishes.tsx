@@ -51,7 +51,7 @@ export default function ChristmasWishes() {
   const { wishes, event } = invitation;
 
   return (
-    <Scene ref={ref} id="wishes" labelledBy="wishes-title" className="velvet grain overflow-hidden px-5 pb-[18svh] pt-[22svh] sm:pt-[26svh]">
+    <Scene ref={ref} id="wishes" labelledBy="wishes-title" className="velvet grain overflow-hidden px-5 pb-[6svh] pt-[clamp(120px,15svh,190px)] sm:pt-[clamp(150px,18vw,230px)]">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-[min(34vw,260px)] min-h-[150px]" data-parallax="0.12">
         <Garland />
       </div>

@@ -135,7 +135,7 @@ export default function DressCode() {
   const { dressCode, images } = invitation;
 
   return (
-    <Scene ref={ref} id="dress-code" labelledBy="dress-title" className="overflow-hidden bg-burgundy-night px-5 pb-[18svh] pt-[16svh]">
+    <Scene ref={ref} id="dress-code" labelledBy="dress-title" className="overflow-hidden bg-burgundy-night px-5 pb-[8svh] pt-[9svh]">
       {images.dressCodeBackground && <img src={assetUrl(images.dressCodeBackground)} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-35" onError={(e) => (e.currentTarget.style.display = 'none')} />}
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_30%,rgba(101,13,36,0.6),transparent_70%)]" />
       <svg viewBox="0 0 600 220" className="pointer-events-none absolute -left-24 top-10 w-[min(70vw,520px)] opacity-80" aria-hidden="true">
@@ -160,7 +160,7 @@ export default function DressCode() {
         </p>
 
         {/* mood board */}
-        <div className="mx-auto mt-14 grid max-w-[920px] grid-cols-3 gap-[clamp(0.8rem,4vw,3rem)] px-1">
+        <div className="mx-auto mt-10 grid max-w-[920px] grid-cols-3 gap-[clamp(0.8rem,4vw,3rem)] px-1">
           {dressCode.swatches.map((s, i) => (
             <div key={s.name} className={i === 1 ? 'mt-[clamp(1.5rem,7vw,4rem)]' : ''}>
               <Swatch {...s} index={i} />
@@ -168,7 +168,7 @@ export default function DressCode() {
           ))}
         </div>
 
-        <div className="mx-auto mt-24 grid max-w-[760px] grid-cols-3 items-end gap-[clamp(0.6rem,4vw,2.5rem)]">
+        <div className="mx-auto mt-16 grid max-w-[760px] grid-cols-3 items-end gap-[clamp(0.6rem,4vw,2.5rem)]">
           {(
             [
               ['Evening Gowns', <Gown key="g" />],
@@ -185,7 +185,7 @@ export default function DressCode() {
           ))}
         </div>
 
-        <p data-reveal className="mx-auto mt-14 max-w-[36ch] font-serif text-[clamp(1.15rem,4.4vw,1.45rem)] leading-relaxed italic text-champagne/90">
+        <p data-reveal className="mx-auto mt-10 max-w-[36ch] font-serif text-[clamp(1.15rem,4.4vw,1.45rem)] leading-relaxed italic text-champagne/90">
           {dressCode.description.split('\n').map((l, i) => (
             <span key={i} className="sm:block">
               {l}{' '}

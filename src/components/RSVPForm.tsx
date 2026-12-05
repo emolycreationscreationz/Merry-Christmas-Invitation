@@ -115,7 +115,7 @@ export default function RSVPForm() {
   const declined = attendance === 'decline';
 
   return (
-    <Scene ref={ref} id="rsvp" labelledBy="rsvp-title" className="velvet grain overflow-hidden px-4 pb-[16svh] pt-[14svh]">
+    <Scene ref={ref} id="rsvp" labelledBy="rsvp-title" className="velvet grain overflow-hidden px-4 pb-[8svh] pt-[10svh]">
       {images.rsvpBackground && <img src={assetUrl(images.rsvpBackground)} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-40" onError={(e) => (e.currentTarget.style.display = 'none')} />}
       <div className="pointer-events-none absolute left-1/2 top-[40%] h-[110vmin] w-[110vmin] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(224,189,120,0.14),transparent_62%)]" />
 

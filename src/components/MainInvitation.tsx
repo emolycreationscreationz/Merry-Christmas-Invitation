@@ -117,7 +117,7 @@ export default function MainInvitation() {
   const d = eventDateParts;
 
   return (
-    <Scene ref={ref} id="invitation" labelledBy="invitation-title" className="overflow-hidden bg-burgundy-deep px-4 py-[16svh]">
+    <Scene ref={ref} id="invitation" labelledBy="invitation-title" className="overflow-hidden bg-burgundy-deep px-4 py-[10svh]">
       {images.invitationBackground && <img src={assetUrl(images.invitationBackground)} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-50" onError={(e) => (e.currentTarget.style.display = 'none')} />}
       {/* bokeh */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">

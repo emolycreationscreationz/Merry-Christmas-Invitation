@@ -108,17 +108,16 @@ export default function App() {
 
       <main ref={mainRef} inert={phase === 'envelope'} aria-hidden={phase === 'envelope' ? true : undefined}>
         <ChristmasWonderland key={`w${cycle}`} active={phase === 'experience'} />
-        <SceneSeam from={NIGHT} to={DEEP} height="16svh" />
+        <SceneSeam from={NIGHT} to={DEEP} height="6svh" sparkle={false} />
         <Suspense fallback={<ScenePlaceholder />}>
           <ChristmasWishes />
-          <SceneSeam from={DEEP} to={DEEP} height="10svh" />
+          <SceneSeam from={DEEP} to={DEEP} height="3svh" />
           <MainInvitation />
-          <SceneSeam from={DEEP} to={DEEP} height="10svh" />
+          <SceneSeam from={DEEP} to={DEEP} height="3svh" />
           <RSVPForm />
-          <SceneSeam from={DEEP} to={NIGHT} height="14svh" />
+          <SceneSeam from={DEEP} to={NIGHT} height="5svh" />
           <DressCode />
-          <SceneSeam from={NIGHT} to={NIGHT} height="8svh" sparkle={false} />
-          <GrandFinale onRelive={onRelive} />
+                    <GrandFinale onRelive={onRelive} />
         </Suspense>
       </main>
 

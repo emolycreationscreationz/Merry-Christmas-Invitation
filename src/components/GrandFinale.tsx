@@ -55,7 +55,7 @@ export default function GrandFinale({ onRelive }: { onRelive: () => void }) {
   }, [cinematic]);
 
   return (
-    <Scene ref={ref} id="finale" labelledBy="finale-title" className={`bg-burgundy-night ${cinematic ? 'h-[340svh]' : ''}`}>
+    <Scene ref={ref} id="finale" labelledBy="finale-title" className={`bg-burgundy-night ${cinematic ? 'h-[250svh]' : ''}`}>
       <div ref={pin} className={`stage-host ${cinematic ? 'sticky top-0 h-[100svh]' : 'relative min-h-[100svh]'} overflow-hidden`}>
         <Stage ref={camera} focusY={45}>
           <FinaleRoom />
